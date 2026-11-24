@@ -41,6 +41,8 @@ nav {
     display: flex;
     background-color: #0F172A;
     padding: 1.5rem;
+    position: sticky;
+    top: 0;
 
 }
 

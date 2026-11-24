@@ -21,59 +21,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Downloads PPT/PDF</title>
     <style>
-        main{
+        main {
             justify-content: center;
-
             display: flex;
         }
 
-        div{
+        div {
             border: 2px solid black;
             padding: 1rem;
             width: auto;
+            line-height: 25px;
         }
 
-        mark{
-            background-color: lightsalmon;
-        }
     </style>
 </head>
 
 <body>
     <?php include './include/header.php'; ?>
 
-    <main style="display: flex;">
+    <main>
         <div>
-            <h2>Internet & Web Technology</h2>
-            <h4>Unit Wise PPT/PDF</h4>
-            <h4>Unit-1 PPT</h4>
-            <a href="https://drive.google.com/file/d/1RQul_5ZseqsHI0-XnPBUg13fTpFT4ciu/view?usp=sharing" target="_blank">Click here to download <strong><mark>Unit-1</mark></strong> PPT</a>
+            <h1>Internet & Web Technology</h1>
+            <h2>Unit Wise PPT</h2>
 
-            <br><br>
-            <h4>Unit-2 PPT</h4>
-            <a href="https://drive.google.com/file/d/19AEkd9M6wCurlj0C2rB6pBlH1toYDNvW/view?usp=sharing" target="_blank">Click here to download <strong><mark>Unit-2</mark></strong> PPT</a>
+            <h3>Unit-1</h3>
+            <a href="https://docs.google.com/presentation/d/12bZvypofGDuNXLGnPyeKeEDIdvS2ggiy/edit?usp=sharing&ouid=111373625339818781039&rtpof=true&sd=true" target="_blank">Click here to download <strong><mark>Unit-1</mark></strong> PPT</a>
 
-            <br><br>
-            <h4>Unit-3 PPT</h4>
-            <a href="https://drive.google.com/file/d/1-CUZ-LqNg1dM_9jwKk6U2PzXHsxNuhdA/view?usp=sharing" target="_blank">Click here to download <strong><mark>Unit-3</mark></strong> PPT</a>
+            <h4>Unit-2</h4>
+            <a href="https://docs.google.com/presentation/d/18-ruC2qgJRpWUrHdxPsTaluGBxqxupj8/edit?usp=sharing&ouid=111373625339818781039&rtpof=true&sd=true" target="_blank">Click here to download <strong><mark>Unit-2</mark></strong> PPT</a>
 
-            <br><br>
-            <h4>Unit-4 PPT</h4>
-            <a href="https://drive.google.com/file/d/1XQpF6hu9xltE2MXEpXM1FYnzyjlgWSDV/view?usp=sharing" target="_blank">Click here to download <strong><mark>Unit-4</mark></strong> PPT</a>
+            <h4>Unit-3</h4>
+            <a href="https://docs.google.com/presentation/d/1iR4wkZCP-EXJOF4TKWrjD6dNOS-L181o/edit?usp=sharing&ouid=111373625339818781039&rtpof=true&sd=true" target="_blank">Click here to download <strong><mark>Unit-3</mark></strong> PPT</a>
 
-            <br><br>
-            <h4>Unit-5 PPT</h4>
-            <a href="https://drive.google.com/file/d/1rOsztQBZLRSb8ivU814ph8Vv7uJN9fkQ/view?usp=sharing" target="_blank">Click here to download <strong><mark>Unit-5</mark></strong> PPT</a>
+            <h4>Unit-4</h4>
+            <a href="https://docs.google.com/presentation/d/1vE8l_-htaAz1vDgrhB90_c5ChqzcqXPI/edit?usp=sharing&ouid=111373625339818781039&rtpof=true&sd=true" target="_blank">Click here to download <strong><mark>Unit-4</mark></strong> PPT</a>
+
+            <h4>Unit-5</h4>
+            <a href="https://docs.google.com/presentation/d/1XEJQwzKZv6tLSN1daHbZunHJXtge8n1V/edit?usp=sharing&ouid=111373625339818781039&rtpof=true&sd=true" target="_blank">Click here to download <strong><mark>Unit-5</mark></strong> PPT</a>
         </div>
 
         <div>
-            <h2>Internet & Web Technology</h2>
-            <h4>RGPV Previous Year's Question Papers</h4>
+            <h1>Internet & Web Technology</h1>
+            <h2>RGPV Previous Year's Question Papers</h2>
 
             <a href="https://drive.google.com/drive/folders/1GbNwxxixpAgefKdwAYONCiJ9pepdxQyQ?usp=drive_link" target="_blank">Click here to download RGPV Previous Year's Question Papers</a>
-
         </div>
     </main>
+
     <?php include './include/footer.php'; ?>
 </body>
 
