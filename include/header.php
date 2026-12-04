@@ -104,14 +104,6 @@
             <li class="dropdown">
                 <a href="#">JavaScript Topics &#9660;</a>
                 <ul class="dropdown-menu">
-                    <li style="font-weight: bolder; color: #FFFFFF;">JavaScript Applications</li>
-                    <li><a href="/JavaScript_Topics/week3_rps.php">RPS Game</a></li>
-                    <li><a href="/JavaScript_Topics/week3_simple_quiz.php">Simple Quiz</a></li>
-                    <li><a href="/JavaScript_Topics/week4_readingDashboard.php">Reading Dashboard</a></li>
-                    <li><a href="/JavaScript_Topics/week4_shoppingCart.php">Shopping Cart</a></li>
-                    <li><a href="/JavaScript_Topics/week4_toDoList.php">To Do List</a></li>
-
-                    <li style="font-weight: bolder; color: #FFFFFF;">JavaScript Topics</li>
                     <li><a href="/JavaScript_Topics/1. variables.php">1. Variables</a></li>
                     <li><a href="/JavaScript_Topics/2. function1.php">2.1 Function 1</a></li>
                     <li><a href="/JavaScript_Topics/2. function2.php">2.2 Function 2</a></li>
