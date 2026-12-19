@@ -1,10 +1,13 @@
 <?xml version="1.0"?>
-<catalog>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<?xml-model href="books.xsd" type="application/xml" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<catalog >
+         
    <book>
       <author>Gambardella, Matthew</author>
       <title>XML Developer's Guide</title>
       <genre>Computer</genre>
-      <price>44.95</price>
+      <price>5.0000</price>
       <publish_date>2000-10-01</publish_date>
       <description>An in-depth look at creating applications with XML.</description>
    </book>

@@ -1,115 +1,81 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-    <!-- UTF-8 stands for Unicode Transformation Format – 8-bit. Unicode: A universal library that assigns a unique number (called a code point) to nearly every character, symbol, and emoji in all world languages. -->
     <meta charset="UTF-8">
-
-    <!-- Define a description of your web page: -->
-    <meta name="description" content="IWT5 is an educational web development and programming resource platform created by Dayanand Yadav, an Assistant Professor in the Computer Science & Engineering Department at Chameli Devi Group of Institutions (CDGI) in Indore, India.">
-
-    <!-- Define keywords for search engines: -->
-    <meta name="keywords" content="HTML, CSS, JavaScript, PHP, MySQL">
-
-    <!-- Define the author of a page: -->
-    <meta name="author" content="Dayanand Yadav">
-
-    <!-- Refresh document every 30 seconds: -->
-    <!-- <meta http-equiv="refresh" content="30"> -->
-
-    <!-- Setting the viewport to make your website look good on all devices: -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Forms</title>
+    <link rel="stylesheet" href="/style.css">
+
     <style>
-        th,
-        td {
-            padding: 10px;
+        main {
+            padding: 20px;
+        }
+
+        fieldset {
+            padding: 20px;
+            width: 50%;
         }
 
         input {
-            width: 300px;
-            height: 40px;
+            width: 250px;
+            height: 30px;
         }
     </style>
+
 </head>
 
 <body>
-<?php include '../include/header.php'; ?>
+    <?php include '../include/header.php'; ?>
+
     <main>
-        <form name="f1" action="" method="POST" onsubmit="return checkpwd()">
-            <fieldset>
-                <legend>HTML Form Example</legend>
-                <table>
-                    <tr>
-                        <td><input type="text" name="fname" placeholder="First Name" required></td>
-                    </tr>
+        <h1>HTML Forms</h1>
 
-                    <tr>
-                        <td> <input type="text" name="lname" placeholder="Last Name" required></td>
-                    </tr>
+        <fieldset>
+            <legend>Sign Up Form</legend>
+            <form action="#" method="POST" name="f1" onsubmit="return chkpwd()">
+                <input type="text" name="fname" required placeholder="First Name" required>
 
-                    <tr>
-                        <td> <input type="password" name="password" id="pwd" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
-                                placeholder="Password"
-                                title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters"
-                                required onmouseover="showpwd()"></td>
-                    </tr>
+                <br><br><input type="text" name="lname" required placeholder="Last Name" required>
 
-                    <tr>
-                        <td><input type="password" name="cpassword" id="cpwd" placeholder="Confirm Password" required></td>
-                    </tr>
+                <br> <br><input type="email" name="email" required placeholder="Email" required>
 
-                    <tr>
-                        <td><span id="pwdmsg"></span></td>
-                    </tr>
+                <br> <br><input type="password" name="password" id="pwd" required placeholder="Password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{8,}"
+                    title="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character." required>
+                <button type="button" onclick="showpwd()">&#128065;</button><br />
 
-                    <tr>
-                        <td> <input type="email" name="email" placeholder="Email" required></td>
-                    </tr>
+                <br><br><input type="password" name="cpassword" required placeholder="Confirm Password" required>
 
-                    <tr>
-                        <td><input type="submit" value="Register" name="register"></td>
-                    </tr>
+                <br><br><input type="submit" name="register" value="Signup">
+            </form>
+        </fieldset>
 
-                    <tr>
-                        <td>
-                            <p>Already registered? <a href="/login.php">Click here to Login</a></p>
-                        </td>
-                    </tr>
-                </table>
-            </fieldset>
-        </form>
-
-        <h2>For more details please refer the Unit-II PPT</h2>
     </main>
-    <?php include '../include/footer.php'; ?>
-
-    <script>
-        // function to check Password
-        function checkpwd() {
-            var p1 = document.f1.password.value;
-            var p2 = document.f1.cpassword.value;
-
-            if (p1 == p2) {
-                return true;
-            } else {
-                document.getElementById("pwdmsg").innerHTML = "Password Mismatch";
-                document.getElementById("pwdmsg").style.color = "#f20f0fff";
-                return false;
-            }
-        }
-
-        // function Show Password
-        function showpwd() {
-            var x = document.getElementById("pwd");
-            if (x.type === "password") {
-                x.type = "text";
-            } else {
-                x.type = "password";
-            }
-        }
-    </script>
 
 </body>
 
 </html>
+
+<script>
+    function showpwd() {
+        let x = document.getElementById('pwd');
+        if (x.type == "password") {
+            x.type = "text";
+        } else {
+            x.type = "password";
+        }
+    }
+
+    function chkpwd() {
+        let p1 = document.f1.password.value;
+        let p2 = document.f1.cpassword.value;
+
+        if (p1 == p2) {
+            return true;
+        } else {
+            alert("Password Mismatch");
+            return false;
+
+        }
+    }
+</script>

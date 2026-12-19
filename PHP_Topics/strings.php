@@ -1,99 +1,58 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-<title>PHP Strings</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strings</title>
 </head>
-<body>
- <?php include '../include/header.php'; ?>
+<?php include '../include/header.php'; ?>
 
-  <h1>PHP String Example 1</h1>
-  <?php
-  echo "Hello";
-  print "Hello";
-  ?>
+<h1>PHP Strigs</h1>
+<h2>Double quoted string output </h2>
+<?php
+$x = "Dayanand";
+echo "Hello $x"; // Returns Hello Dayanand
+?>
 
-  <h1>PHP String Example 2</h1>
+<h2>Single quoted string output </h2>
+<?php
+$x = "Dayanand";
+echo 'Hello $x'; // Returns Hello Dayanand
+?>
 
-  <?php
-  $firstName = "Dayanand";
-  $lastName = "Yadav";
-  $fullName = $firstName . " " . $lastName;
-  echo $fullName;
-  ?>
+<h2>PHP strlen() function returns the length of a string</h2>
+<?php
+echo strlen("Hello world!");
+?>
 
-  <h1>PHP String Example 3</h1>
+<h2>The PHP str_word_count() function counts the number of words in a string.</h2>
+<?php
+echo str_word_count("Hello world!");
+?>
 
-  <?php
-  $x = "John";
-  echo 'Hello $x';
-  ?>
+<h2>The PHP strtoupper() function returns a string in upper case</h2>
+<?php
+$x = "Hello World!";
+echo strtoupper($x);
+?>
 
-  <h1>PHP String Example 4</h1>
+<h2>The PHP strtolower() function returns a string in lower case</h2>
+<?php
+$x = "DAYANAND";
+echo strtolower($x);
+?>
 
-  <?php
-  $x = "John";
-  echo "Hello $x";
-  ?>
+<h2>String Concatenation</h2>
+<h3>To concatenate, or combine, two strings you can use the .operator</h3>
+<?php
+$x = "Hello";
+$y = "World";
+echo $x . " " . $y;
+?>
 
-  <h1>PHP String Example 5</h1>
+<?php include '../include/footer.php'; ?>
 
-  <?php
-  echo strlen("Dayanand");
-  ?>
-
-  <h1>PHP String Example 6</h1>
-
-  <?php
-  echo str_word_count("Dayanand Yadav");
-  ?>
-
-  <h1>PHP String Example 7</h1>
-
-  <?php
-  $txt = "I really love PHP!";
-  var_dump(str_contains($txt, "love"));
-  ?>
-
-  <?php
-  $txt = "I really love PHP!";
-  var_dump(str_contains($txt, "Love"));
-  ?>
-
-  <h1>PHP Example 8</h1>
-
-  <?php
-  $x = "dayanand";
-  echo strtoupper($x);
-  ?>
-
-  <h1>PHP Example 9</h1>
-
-  <?php
-  $x = "DAYANAND";
-  echo strtolower($x);
-  ?>
-
-  <h1>PHP Example 10</h1>
-
-  <?php
-  $x = "Dayanand";
-  $y = "Yadav";
-  $z = $x . " " . $y;
-  echo $z;
-  ?>
-
-  <h1>PHP Example 11</h1>
-
-  <?php
-  $x = "Dayanand Yadav";
-  echo substr($x, 5, 3);
-  ?>
-
-
- <?php include '../include/footer.php'; ?>
 </body>
 
 </html>
