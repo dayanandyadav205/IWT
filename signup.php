@@ -37,12 +37,12 @@ if (isset($_POST['signup'])) {
     <title>Sign Up</title>
     <style>
         fieldset {
-            width: 70%;
+            width: 50%;
             padding: 20px;
         }
 
         input {
-            font-size: 25px;
+            font-size: 20px;
         }
     </style>
 </head>

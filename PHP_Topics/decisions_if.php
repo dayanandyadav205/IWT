@@ -8,25 +8,38 @@
 </head>
 
 <body>
-    <?php include '../include/header.php'; ?>
+    <?php
+    include '../include/header.php'; 
+    ?>
 
     <h1>Decisions & Looping</h1>
 
     <h1>PHP Decision</h1>
     <h2>If conditions</h2>
+    <h1>PHP Simple Program 2</h1>
     <form action="" method="POST">
-        <input type="number" name="myMarks" placeholder="Input your marks out of 100" required>
-        <input type="submit" name="submit" value="Calculate Your Grade">
+        <input type="text" name="fname" placeholder="first name">
+        <input type="number" name="percentage" placeholder="percentage">
+        <br>
+        <input type="submit" name="submit">
     </form>
+
     <?php
     if (isset($_POST['submit'])) {
-        $myMarks = $_POST['myMarks'];
-        if ($myMarks <= 40) {
-            echo "You are passed with C Grade";
+        $fname =  $_POST['fname'];
+        $percentage = $_POST['percentage'];
+
+        echo "Hello " . $fname . "<br/>";
+
+        if ($percentage > 60) {
+            echo "You are passed with first division";
         }
     }
     ?>
-    <?php include '../include/footer.php'; ?>
+
+    <?php
+    // include '../include/footer.php'; 
+    ?>
 
 </body>
 

@@ -57,7 +57,6 @@ if (isset($_POST['login'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
-    <link rel="stylesheet" href="/style.css">
     <style>
         fieldset {
             width: 40%;
@@ -65,7 +64,7 @@ if (isset($_POST['login'])) {
         }
 
         input {
-            font-size: 25px;
+            font-size: 20px;
         }
     </style>
 </head>

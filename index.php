@@ -45,15 +45,15 @@
                         Computer Science & Engineering Department in
                         Chameli Devi Group of Institutions, Indore </p>
                 </div>
-
-                <div class="mylinks">
-                    <h4>My links</h4>
-                    <a href="https://github.com/dayanandyadav205" target="_blank"><img src="/images/github.jpg"
-                            alt="My GitHub page"></a>
-                    <a href="https://www.linkedin.com/in/dayanandyadav205/" target="_blank"><img src="/images/linkedin.jpg"
-                            alt="My Linkedin page"></a>
-                </div>
             </div>
+            <div class="mylinks">
+                <h4>My links</h4>
+                <a href="https://github.com/dayanandyadav205" target="_blank"><img src="/images/github.jpg"
+                        alt="My GitHub page"></a>
+                <a href="https://www.linkedin.com/in/dayanandyadav205/" target="_blank"><img src="/images/linkedin.jpg"
+                        alt="My Linkedin page"></a>
+            </div>
+
         </aside>
 
         <main>
@@ -69,9 +69,7 @@
             </article>
 
             <article class="article2">
-                <article class="article2-child">
-                    <p>Done</p>
-                </article>
+
                 <h1>HTML</h1>
                 <p>The structural backbone of the web. HTML is used to define and arrange elements on a webpage,
                     such as paragraphs, headers, links, and forms.</p>

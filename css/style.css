@@ -72,13 +72,20 @@ nav ul a:hover {
 .dropdown-menu {
     display: none;
     position: absolute;
-    width: 250%;
+    width: 300%;
     background-color: #0F172A;
+    max-height: 80vh;
+    /* Prevents dropdown from going past the bottom of the screen */
+    overflow-y: auto;
+    /* Enables vertical scrolling for items 14+ */
+    overflow-x: hidden;
+    /* Prevents horizontal scrollbar */
+    z-index: 1001;
 }
 
 
 .dropdown:hover .dropdown-menu {
-    display: block;
+    display: grid;
 }
 
 
@@ -95,7 +102,8 @@ pre {
 /*=========== Aside main CSS========= */
 aside {
     background-color: #0F172A;
-    flex: 30%;
+    flex: 25%;
+    color: white;
 }
 
 .myprofile {
@@ -107,21 +115,30 @@ aside {
     padding-right: 20px;
     padding-bottom: 20px;
     padding-top: 20px;
-    /* padding: 20px; */
-    /* border-left: 5px solid red;
-    border-right: 20px solid white;
-    border-top: 20px solid orange;
-    border-bottom: 20px solid yellow; */
-    border: 5px solid white;
-
-    /* margin-left: 20px;
-    margin-right: 20px;
-    margin-top: 20px;
-    margin-bottom: 20px; */
-
-    margin: 20px;
-
     text-align: justify;
+    border: 2px solid white;
+}
+
+
+.mylinks {
+    /* display: flex; */
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    text-align: justify;
+    border: 2px solid white;
+
+}
+
+.mylinks img {
+    padding: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
 }
 
 .myimage {
@@ -129,15 +146,14 @@ aside {
 }
 
 
-aside img {
+.myimage img {
     width: 100px;
     height: 100px;
     border-radius: 50%;
 }
 
-aside p {
-    color: white;
-}
+
+
 
 main {
     background-color: #ffffff;
@@ -159,20 +175,6 @@ main {
     padding: 20px;
     border: 2px solid black;
     margin: 20px;
-}
-
-.article2 {
-    position: relative;
-}
-
-.article2-child {
-    position: absolute;
-    left: 1000px;
-    top: -10px;
-    background-color: red;
-    color: white;
-    border: 2px solid black;
-    border-radius: 10px;
 }
 
 footer {
@@ -256,23 +258,18 @@ footer p {
 
     .aside-main {
         display: block;
-        /* flex-direction: column; */
+        flex-direction: column;
+
     }
 
-    /* Main of Home page */
-
-    .article2-child {
-        /* position: absolute; */
-        left: 480px;
-        top: -10px;
-        background-color: red;
-        color: white;
-        border: 2px solid black;
-        border-radius: 10px;
+    aside img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
     }
+
 
     footer {
         text-align: center;
-        font-size: 60%;
     }
 }
