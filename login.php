@@ -24,7 +24,8 @@ if (isset($_POST['login'])) {
 
     if ($row = mysqli_fetch_assoc($result)) {
         // Note: Use password_verify($password, $row['password']) if passwords are hashed on signup
-        if ($password === $row['password']) {
+        if (password_verify($password, $row['password'])) {
+            session_regenerate_id(true); // Prevents session fixation attacks
             $_SESSION['email'] = $email;
 
             if (isset($_POST['remember'])) {
@@ -57,6 +58,7 @@ if (isset($_POST['login'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+    <link rel="stylesheet" href="/style.css">
     <style>
         fieldset {
             width: 40%;
@@ -64,7 +66,7 @@ if (isset($_POST['login'])) {
         }
 
         input {
-            font-size: 20px;
+            font-size: 25px;
         }
     </style>
 </head>
@@ -88,6 +90,7 @@ if (isset($_POST['login'])) {
                 <input type="submit" name="login" value="Login">
                 <br><br>
                 <p>Not regitered yet?</p><a href="/signup.php">Sign up here</a>
+
             </fieldset>
         </form>
     </main>

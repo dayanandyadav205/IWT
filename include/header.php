@@ -1,9 +1,12 @@
 <?php
-error_reporting(0);
+// error_reporting(0);
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
 
-session_start();
+// $email = $_SESSION['email'];
+$email = $_SESSION['email'] ?? ''; // Safe: returns '' if 'email' is not set
 
-$email = $_SESSION['email'];
 ?>
 
 <!DOCTYPE html>
@@ -20,9 +23,12 @@ $email = $_SESSION['email'];
 
 <body>
     <!-- This is header section -->
-    <div style="width: 100%; text-align: right;">
-        <h1><?php echo $_SESSION['email']; ?></h1>
-    </div>
+    <?php if (!empty($email)): ?>
+        <div style="width: 100%; text-align: right;">
+            <h2><?php echo htmlspecialchars($email); ?></h2>
+        </div>
+    <?php endif; ?>
+
     <header>
         <div>
             <img src="/images/logo.jpg" alt="IWT Logo">
@@ -149,9 +155,9 @@ $email = $_SESSION['email'];
             </li>
 
             <!-- Dynamic Auth Links -->
-            <?php if (isset($_SESSION['email'])): ?>
-                <li><a href="/logout.php">Logout</a></li>
+            <?php if (!empty($email)): ?>
                 <li><a href="/dashboard.php">Dashboard</a></li>
+                <li><a href="/logout.php">Logout</a></li>
             <?php else: ?>
                 <li><a href="/signup.php">Sign Up</a></li>
                 <li><a href="/login.php">Login</a></li>
