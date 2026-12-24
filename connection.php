@@ -1,7 +1,7 @@
 <?php
 $host = "localhost";
 $user = "root"; 
-$password = "12345";
+$password = "Xyz@123";
 $database = "iwt_db";
 
 $conn = mysqli_connect($host, $user, $password, $database);
